@@ -24,7 +24,7 @@ body {
 }
 
 .card-header {
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
   text-align: center;
 }
 
@@ -40,7 +40,73 @@ body {
   margin-top: 0.25rem;
 }
 
-/* Floating Label Inputs */
+/* Social Buttons */
+.social-login {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-social {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.google-btn {
+  background-color: #ffffff;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.google-btn:hover {
+  background-color: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.github-btn {
+  background-color: #181717;
+  color: #ffffff;
+  border: 1px solid #181717;
+}
+
+.github-btn:hover {
+  background-color: #2b2a2a;
+}
+
+/* Divider Line */
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.divider span {
+  padding: 0 0.75rem;
+  color: #9ca3af;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Form Inputs & Floating Labels */
 .input-group {
   position: relative;
   margin-bottom: 1.25rem;
@@ -72,7 +138,6 @@ body {
   transition: all 0.2s ease;
 }
 
-/* Float label on focus or content presence */
 .input-group input:focus ~ label,
 .input-group input:not(:placeholder-shown) ~ label {
   top: 0.65rem;
@@ -86,7 +151,7 @@ body {
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
-/* Password Toggle Icon */
+/* Password Visibility Toggle */
 #togglePassword {
   position: absolute;
   right: 0.75rem;
@@ -121,7 +186,7 @@ body {
   min-height: 1rem;
 }
 
-/* Options Bar */
+/* Actions & Checkbox */
 .form-actions {
   display: flex;
   align-items: center;
